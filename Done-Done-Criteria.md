@@ -1,1 +1,1 @@
-As a group, we have decided that an issue is "done done" when at least two members of the group, other than the person who worked on said issue, have reviewed and approved the work and/or changes done.
+As a group, we have decided that an issue is "done done" when at least two members of the group, other than the person who worked on said issue, have reviewed and approved the work and/or changes done. That way, the majority of the group (3/5 people) will have reviewed every issue.
